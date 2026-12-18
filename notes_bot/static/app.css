@@ -8,8 +8,9 @@
   --accent: #a5d9bd;
   --gold: #dcc18c;
   --display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  scrollbar-color: #668b83 transparent;
 }
-* { box-sizing: border-box; }
+* { box-sizing: border-box; scrollbar-width: thin; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
 [hidden] { display: none !important; }
 a { color: var(--accent); text-decoration: none; }
